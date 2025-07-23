@@ -26,7 +26,12 @@ A world where plant health is just one click away.
 
 ## 🖼️ Logo Usage
 
-![Logo](assets/logo.png)
+| <img src="assets/logo-variations/black-icon.png" width="100"><br> | <img src="assets/logo-variations/bottle-green.png" width="100"><br>| <img src="assets/logo-variations/bottle-in-darkgreen-bg.png" width="100"><br>| <img src="assets/logo-variations/bottle-black.png" width="100"><br> |
+|---|---|---|---|
+| <img src="assets/logo-variations/icon.png" width="100"><br> | <img src="assets/logo-variations/main.png" width="100"><br>| <img src="assets/logo-variations/stethescope-black.png" width="100"><br>| <img src="assets/logo-variations/stethescope-green.png" width="100"><br>|
+| <img src="assets/logo-variations/stethescope-in-black-bg.png" width="100"><br>| <img src="assets/logo-variations/stethescope-in-light-green-bg.png" width="100"><br>| <img src="assets/logo-variations/stethescope-white-in-dark-green-bg.png" width="100"><br>| <img src="assets/logo-variations/white-bottle-in-light-green-bg.png" width="100"><br>|
+| <img src="assets/logo-variations/white-icon-with-black-bg.png" width="100"><br>| <img src="assets/logo-variations/white-icon-with-light-green-bg.png" width="100"><br>| <img src="assets/logo-variations/white-icon-with-green-bg.png" width="100"><br>| <img src="assets/logo-variations/white-bottle-in-black-bg.png" width="100"><br>|
+
 
 
 
