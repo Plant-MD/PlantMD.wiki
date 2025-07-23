@@ -25,8 +25,16 @@ A world where plant health is just one click away.
 
 
 ## 🖼️ Logo Usage
+## 🌿 PlantMD Logo Variations
 
-![Logo](assets/logo.png)
+Here’s a showcase of 16 logo explorations for PlantMD:
+
+| <img src="assets/logo-variations/black-icon.png" width="100"><br>black-icon | <img src="assets/logo-variations/bottle-green.png" width="100"><br>bottle green | <img src="assets/logo-variations/bottle-in-darkgreen-bg.png" width="100"><br>bottle in darkgreen bg | <img src="assets/logo-variations/bottle-black.png" width="100"><br>bottle-black |
+|---|---|---|---|
+| <img src="assets/logo-variations/icon.png" width="100"><br>icon | <img src="assets/logo-variations/main.png" width="100"><br>main | <img src="assets/logo-variations/stethescope-black.png" width="100"><br>stethescope black | <img src="assets/logo-variations/stethescope-green.png" width="100"><br>stethescope green |
+| <img src="assets/logo-variations/stethescope-in-black-bg.png" width="100"><br>stethescope in black bg | <img src="assets/logo-variations/stethescope-in-light-green-bg.png" width="100"><br>stethescope in light-green bg | <img src="assets/logo-variations/stethescope-white-in-dark-green-bg.png" width="100"><br>stethescope white in dark-green bg | <img src="assets/logo-variations/white-bottle-in-light-green-bg.png" width="100"><br>white bottle in light green bg |
+| <img src="assets/logo-variations/white-icon-with-black-bg.png" width="100"><br>white icon with black bg | <img src="assets/logo-variations/white-icon-with-light-green-bg.png" width="100"><br>white icon with light-green bg | <img src="assets/logo-variations/white-icon-with-green-bg.png" width="100"><br>white icon with green bg | <img src="assets/logo-variations/white-bottle-in-black-bg.png" width="100"><br>white bottle in black bg |
+
 
 
 
