@@ -84,7 +84,7 @@ Keep clear space equal to the height of the letter “P” around all sides.
 | <img src="assets/Sprouty-variants/hello.png" width="100"><br> | <img src="assets/Sprouty-variants/heyy.png" width="100"><br>| <img src="assets/Sprouty-variants/huh.png" width="100"><br>| <img src="assets/Sprouty-variants/ohh.png" width="100"><br> |
 |---|---|---|---|
 | <img src="assets/Sprouty-variants/really.png" width="100"><br> | <img src="assets/Sprouty-variants/sad-sprouty.png" width="100"><br>| <img src="assets/Sprouty-variants/selfie.png" width="100"><br>| <img src="assets/Sprouty-variants/sprouty-pointing-up.png" width="100"><br>|
-| <img src="assets/Sprouty-variants/sick-sprouty-pointing-up.png" width="100"><br>| <img src="assets/Sprouty-variants/sad-sick-sprouty.png" width="100"><br>| <img src="assets/Sprouty-variants/sick-selfie.png" width="100"><br>|
+| <img src="assets/Sprouty-variants/sick-sprouty-pointing-up.png" width="100"><br>| <img src="assets/Sprouty-variants/sad-sick-sprouty.png" width="100"><br>| <img src="assets/Sprouty-variants/sick-selfie.png" width="100"><br>| <img src="assets/Sprouty-variants/hi.png" width="100"><br>|
 
 
 > The PlantMD mascot is our friendly face: expressive, green, and growth-loving. It adds charm and trust to every interaction.
